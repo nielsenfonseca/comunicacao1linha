@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+override.tf
+*.backup
+
+# VSCode
+.vscode/
+
+# FAISS index / caches
+faiss_4001_index/
+
+# Lambda package
+*.zip
