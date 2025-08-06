@@ -1,0 +1,14 @@
+lambda-kendra.zip
+terraform.tfstate
+data/CartaCirc_4001.pdf
+data/chunks.json
+data/circular_4001.txt
+infra/.terraform.lock.hcl
+infra/terraform.tfstate.backup
+infra/.terraform/providers/registry.terraform.io/hashicorp/aws/5.100.0/windows_386/LICENSE.txt
+infra/.terraform/providers/registry.terraform.io/hashicorp/aws/5.100.0/windows_386/terraform-provider-aws_v5.100.0_x5.exe
+infra/.terraform/providers/registry.terraform.io/hashicorp/random/3.7.2/windows_386/LICENSE.txt
+infra/.terraform/providers/registry.terraform.io/hashicorp/random/3.7.2/windows_386/terraform-provider-random_v3.7.2_x5.exe
+services/build/__pycache__/jsonpatch.cpython-313.pyc
+
+services/build/
